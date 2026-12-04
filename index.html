@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8eee9">
+  <meta name="description" content="A little digital care package made for Sophia.">
+  <title>For Sophia ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="backgroundMusic" src="assets/music.mp3" preload="none" loop></audio>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Back to the beginning">little things <span>♡</span></a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Play background music" aria-pressed="false">
+      <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span id="musicLabel">Play our song</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">A LITTLE CARE PACKAGE, MADE WITH CARE</p>
+        <h1 class="reveal">For <em>Sophia</em><span class="hero-heart">♡</span></h1>
+        <p class="hero-subtitle reveal">A little something to make your day brighter.</p>
+        <button class="primary-button reveal" id="openSurprise" type="button">Open your little surprise <span>↗</span></button>
+        <p class="tiny-note reveal">Made just for you, with a little extra thought.</p>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a bouquet of flowers">
+        <div class="sun-disc"></div>
+        <div class="bouquet-wrap">
+          <svg class="bouquet" viewBox="0 0 430 470" role="img" aria-label="A hand-drawn bouquet of lilies, roses, and peonies">
+            <path class="stem" d="M205 400 C185 310 120 245 102 150 M208 400 C220 305 290 235 315 135 M211 400 C195 315 205 235 210 110 M210 400 C260 320 340 295 365 220 M204 400 C150 330 65 310 45 235"/>
+            <path class="leaf" d="M150 302 C95 270 70 285 83 315 C105 340 135 328 150 302Z"/>
+            <path class="leaf" d="M255 310 C300 260 338 270 328 300 C310 327 278 327 255 310Z"/>
+            <path class="leaf" d="M185 250 C145 205 151 180 180 195 C202 215 202 235 185 250Z"/>
+            <path class="leaf" d="M248 225 C285 180 315 184 304 210 C286 235 266 238 248 225Z"/>
+            <g class="lily" transform="translate(103 123)">
+              <path d="M0 12 C-55 -12 -60 -68 -15 -48 C-2 -42 2 -20 0 12Z"/>
+              <path d="M0 12 C-15 -48 10 -85 28 -42 C34 -25 20 -2 0 12Z"/>
+              <path d="M0 12 C25 -45 70 -55 55 -12 C48 5 22 15 0 12Z"/>
+              <path d="M0 12 C62 8 83 48 40 55 C20 58 5 35 0 12Z"/>
+              <path d="M0 12 C15 65 -20 87 -35 48 C-42 30 -20 15 0 12Z"/>
+              <path d="M0 12 C-62 45 -89 15 -50 -8 C-32 -18 -10 0 0 12Z"/>
+              <circle cx="0" cy="12" r="6"/>
+              <path class="pollen" d="M0 12 L-12 -12 M0 12 L16 -13 M0 12 L24 3 M0 12 L-17 32"/>
+            </g>
+            <g class="rose" transform="translate(315 120)">
+              <circle r="43"/>
+              <path d="M-25 -4 C-35 -38 2 -52 16 -27 C30 -4 4 7 -8 -8 C-18 -21 -1 -33 10 -20 C20 -7 3 4 -8 -1"/>
+              <path d="M-38 10 C-55 -17 -35 -45 -16 -36 M20 -37 C47 -28 52 2 31 18 M-14 39 C-42 34 -48 7 -33 -9"/>
+            </g>
+            <g class="peony" transform="translate(210 82)">
+              <path d="M0 -48 C30 -68 48 -40 29 -20 C58 -23 66 12 35 20 C51 46 22 62 4 37 C-15 65 -47 43 -29 17 C-59 4 -46 -30 -17 -24 C-23 -51 -1 -64 0 -48Z"/>
+              <path d="M-18 -12 C-7 -36 24 -28 23 -7 C43 8 16 31 -3 19 C-23 31 -39 4 -18 -12Z"/>
+              <path d="M-12 -6 C0 -20 18 -6 7 7 C-5 19 -20 6 -12 -6Z"/>
+            </g>
+            <g class="small-rose" transform="translate(45 220)">
+              <circle r="29"/><path d="M-15 -2 C-23 -25 3 -35 13 -18 C22 -2 4 6 -5 -5 C-12 -14 0 -22 8 -13"/>
+            </g>
+            <path class="wrap" d="M112 350 Q205 380 307 345 L275 458 Q207 482 143 453Z"/>
+            <path class="wrap-fold" d="M112 350 Q205 405 307 345 L270 390 Q200 420 130 383Z"/>
+            <path class="ribbon" d="M205 390 C175 360 153 380 180 403 C153 427 182 438 205 408 C228 438 258 423 231 403 C257 379 233 361 205 390Z"/>
+          </svg>
+        </div>
+        <span class="floating-note note-a">a little bloom</span>
+        <span class="floating-note note-b">just because ♡</span>
+      </div>
+      <div class="hero-bottom"><span>SCROLL A LITTLE</span><span class="scroll-line"></span></div>
+    </section>
+
+    <section class="intro section-pad" id="surprise">
+      <div class="section-kicker">01 / A SMALL REMINDER</div>
+      <div class="intro-content">
+        <p class="script-line">Hey, you.</p>
+        <h2>Today deserves<br><em>a softer pace.</em></h2>
+        <p class="body-copy">I heard you haven't been feeling your best. So here's a tiny corner of the internet filled with a few things you like, a little encouragement, and a reminder to take good care of yourself.</p>
+        <button class="text-button" id="kindnessButton" type="button">A little reminder <span>↗</span></button>
+        <p class="kindness-message" id="kindnessMessage" aria-live="polite">You don't have to do everything today. Rest is productive, too.</p>
+      </div>
+      <div class="intro-stamp" aria-hidden="true"><span>TAKE IT<br>EASY</span><b>♡</b></div>
+    </section>
+
+    <section class="flowers-section section-pad" id="flowers">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / THE FLOWER CORNER</div><h2>A few <em>lovely things.</em></h2></div>
+        <p>A little bouquet, picked with your favorites in mind.</p>
+      </div>
+      <div class="flower-grid">
+        <button class="flower-card lily-card" data-flower="lily" type="button">
+          <span class="flower-art lily-art"><svg viewBox="0 0 160 160" aria-hidden="true"><g transform="translate(80 78)"><path d="M0 10 C-55 -15 -58 -67 -15 -48 C-2 -42 2 -20 0 10Z"/><path d="M0 10 C-15 -48 10 -82 28 -42 C34 -25 20 -2 0 10Z"/><path d="M0 10 C25 -45 70 -55 55 -12 C48 5 22 15 0 10Z"/><path d="M0 10 C62 8 83 48 40 55 C20 58 5 35 0 10Z"/><path d="M0 10 C15 65 -20 87 -35 48 C-42 30 -20 15 0 10Z"/><path d="M0 10 C-62 45 -89 15 -50 -8 C-32 -18 -10 0 0 10Z"/><circle r="6"/></g></svg></span>
+          <span class="flower-name">01 — Lily</span><span class="flower-desc">Graceful, bright, and quietly lovely.</span><span class="card-tap">Tap for a little note ↗</span>
+        </button>
+        <button class="flower-card rose-card" data-flower="rose" type="button">
+          <span class="flower-art rose-art"><svg viewBox="0 0 160 160" aria-hidden="true"><g transform="translate(80 80)"><circle r="52"/><path d="M-30 -4 C-43 -44 2 -59 20 -31 C39 -3 5 10 -9 -9 C-23 -25 -1 -42 14 -25 C29 -7 4 7 -10 -1"/><path d="M-48 14 C-68 -20 -44 -55 -20 -43 M24 -44 C58 -34 65 3 38 23 M-18 47 C-52 41 -60 8 -40 -11"/></g></svg></span>
+          <span class="flower-name">02 — Red rose</span><span class="flower-desc">A classic little reminder of warmth.</span><span class="card-tap">Tap for a little note ↗</span>
+        </button>
+        <button class="flower-card peony-card" data-flower="peony" type="button">
+          <span class="flower-art peony-art"><svg viewBox="0 0 160 160" aria-hidden="true"><g transform="translate(80 80)"><path d="M0 -55 C34 -78 55 -44 32 -22 C67 -27 75 14 39 22 C57 53 24 70 5 42 C-18 75 -54 49 -33 20 C-69 5 -54 -35 -20 -27 C-27 -58 -1 -73 0 -55Z"/><path d="M-21 -14 C-8 -43 29 -32 27 -8 C50 10 19 40 -4 23 C-30 39 -48 4 -21 -14Z"/><path d="M-14 -8 C0 -25 22 -7 9 9 C-6 24 -24 8 -14 -8Z"/></g></svg></span>
+          <span class="flower-name">03 — Peony</span><span class="flower-desc">Soft, full, and impossible not to admire.</span><span class="card-tap">Tap for a little note ↗</span>
+        </button>
+      </div>
+      <p class="flower-message" id="flowerMessage" aria-live="polite">Pick a flower. There's a tiny note tucked inside.</p>
+    </section>
+
+    <section class="chocolate-section section-pad" id="chocolate">
+      <div class="section-kicker">03 / SOMETHING SWEET</div>
+      <div class="chocolate-layout">
+        <div class="chocolate-copy"><p class="script-line">A tiny treat break</p><h2>A little sweetness<br><em>for you.</em></h2><p class="body-copy">Because a day can always use a little chocolate. I remembered these two made your favorites list.</p></div>
+        <div class="chocolate-items">
+          <button class="chocolate-item toblerone" data-chocolate="toblerone" type="button">
+            <span class="choco-shape triangle"><span>TOBLERONE</span><small>SWISS MILK CHOCOLATE</small></span>
+            <strong>Toblerone</strong><small>Mountain-sized sweetness.</small>
+          </button>
+          <button class="chocolate-item cadbury" data-chocolate="cadbury" type="button">
+            <span class="choco-shape bar"><span>Cadbury</span><small>DAIRY MILK</small></span>
+            <strong>Cadbury</strong><small>A little square of happy.</small>
+          </button>
+        </div>
+      </div>
+      <p class="chocolate-message" id="chocolateMessage" aria-live="polite">Tap a favorite for a tiny chocolate-sized surprise.</p>
+    </section>
+
+    <section class="beauty-section section-pad" id="beauty">
+      <div class="beauty-heading"><div class="section-kicker">04 / YOUR LITTLE BEAUTY SHELF</div><h2>Little things that<br><em>make you glow.</em></h2><p>A small nod to the brands you love.</p></div>
+      <div class="beauty-shelf">
+        <div class="beauty-product strokes"><span class="product-cap"></span><span class="product-brand">STROKES</span><span class="product-type">beauty</span></div>
+        <div class="beauty-product teviant"><span class="product-cap"></span><span class="product-brand">TEVIANT</span><span class="product-type">makeup</span></div>
+        <div class="beauty-product grwm"><span class="product-cap"></span><span class="product-brand">GRWM</span><span class="product-type">cosmetics</span></div>
+      </div>
+      <p class="beauty-footnote">No shopping list here — just remembered favorites. ♡</p>
+    </section>
+
+    <section class="cat-section section-pad" id="cat">
+      <div class="cat-copy"><div class="section-kicker">05 / A TINY VISITOR</div><p class="script-line">Psst... you have company.</p><h2>Your little<br><em>companion.</em></h2><p class="body-copy">This little friend has been assigned one very important job: reminding you to rest and smile.</p><p class="cat-message" id="catMessage" aria-live="polite">Meow. I brought you a tiny hug.</p><button class="primary-button dark-button" id="catButton" type="button">Give the kitty a tap <span>♡</span></button></div>
+      <button class="cat-stage" id="catStage" type="button" aria-label="Pet the illustrated cat for a message">
+        <span class="cat-sparkle sparkle-one">✦</span><span class="cat-sparkle sparkle-two">♡</span>
+        <svg class="cat-svg" viewBox="0 0 320 300" role="img" aria-label="A cute cream-colored cat sitting">
+          <path class="cat-tail" d="M224 223 C300 245 299 155 260 166 C236 173 249 198 267 188"/>
+          <path class="cat-body" d="M75 245 C58 179 80 112 155 108 C234 105 266 172 248 245Z"/>
+          <path class="cat-ear" d="M91 105 L79 24 Q77 11 91 22 L145 68Z"/><path class="cat-ear" d="M181 68 L230 22 Q244 10 241 29 L229 112Z"/>
+          <path class="cat-inner-ear" d="M96 78 L91 39 L124 70Z"/><path class="cat-inner-ear" d="M197 70 L230 38 L221 85Z"/>
+          <ellipse class="cat-face" cx="160" cy="135" rx="83" ry="76"/>
+          <path class="cat-eye" d="M119 132 Q131 145 143 132"/><path class="cat-eye" d="M177 132 Q190 145 202 132"/>
+          <path class="cat-nose" d="M153 151 Q160 145 167 151 L160 158Z"/>
+          <path class="cat-mouth" d="M160 158 Q150 171 141 163 M160 158 Q170 171 179 163"/>
+          <path class="cat-whisker" d="M92 151 L129 156 M91 166 L128 165 M191 156 L228 151 M192 165 L229 166"/>
+          <path class="cat-belly" d="M116 221 Q160 192 204 221 L210 246 L110 246Z"/>
+          <circle class="cat-cheek" cx="111" cy="154" r="12"/><circle class="cat-cheek" cx="209" cy="154" r="12"/>
+        </svg>
+        <span class="cat-caption">tap to pet ♡</span>
+      </button>
+    </section>
+
+    <section class="letter-section section-pad" id="letter">
+      <div class="section-kicker">06 / SOMETHING FROM ME</div>
+      <div class="letter-heading"><p class="script-line">A note, just for you</p><h2>A little <em>letter.</em></h2><p>Whenever you're ready, there's something inside.</p></div>
+      <button class="envelope-button" id="envelopeButton" type="button" aria-expanded="false" aria-controls="letterPaper">
+        <span class="envelope-back"></span><span class="envelope-letter-preview">A little note for Sophia ♡</span><span class="envelope-flap"></span><span class="envelope-front"></span><span class="envelope-seal">♡</span>
+        <span class="envelope-hint">Tap to open</span>
+      </button>
+      <article class="letter-paper" id="letterPaper" hidden>
+        <p class="letter-date">A little note for you</p>
+        <p>Hi, Sophia! ♡</p>
+        <p>I heard you're not feeling your best, so I wanted to make a little something that might brighten your day.</p>
+        <p>If I could, I'd send you a bouquet of lilies, red roses, and peonies, along with your favorite chocolates. For now, I hope this tiny surprise can do a little of that.</p>
+        <p>Please take things slowly, get some rest, and be gentle with yourself. I hope you feel a little better each day.</p>
+        <p>You deserve lovely things, happy moments, and plenty of reasons to smile.</p>
+        <p>Sending you a little sunshine and wishing you a speedy recovery.</p>
+        <p class="letter-signoff">Get well soon, Sophia! ♡</p>
+      </article>
+    </section>
+
+    <section class="photos-section section-pad" id="photos">
+      <div class="section-heading">
+        <div><div class="section-kicker">07 / LITTLE MOMENTS</div><h2>A page of <em>you.</em></h2></div>
+        <p>A few snapshots for this little scrapbook.</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="polaroid photo-one"><img src="assets/photos/sophia-01.jpeg" alt="Sophia smiling softly in a photo" loading="lazy"><figcaption>lovely as ever ♡</figcaption></figure>
+        <figure class="polaroid photo-two"><img src="assets/photos/sophia-02.jpeg" alt="A close-up portrait of Sophia" loading="lazy"><figcaption>a little moment</figcaption></figure>
+        <figure class="polaroid photo-three"><img src="assets/photos/sophia-03.jpeg" alt="Sophia relaxing and taking a selfie" loading="lazy"><figcaption>just you</figcaption></figure>
+        <figure class="polaroid photo-four"><img src="assets/photos/sophia-04.jpeg" alt="A black and white mirror selfie" loading="lazy"><figcaption>film memories</figcaption></figure>
+        <figure class="polaroid photo-five"><img src="assets/photos/sophia-05.jpeg" alt="Sophia making a playful expression in a selfie" loading="lazy"><figcaption>that smile</figcaption></figure>
+        <figure class="polaroid photo-six"><img src="assets/photos/sophia-06.jpeg" alt="A close-up selfie of Sophia" loading="lazy"><figcaption>one for the scrapbook</figcaption></figure>
+      </div>
+      <p class="photo-note">A little gallery, kept simple and sweet.</p>
+    </section>
+
+    <section class="final-section section-pad" id="final">
+      <div class="final-flower" aria-hidden="true">✿</div>
+      <div class="section-kicker">08 / ONE LAST THING</div>
+      <p class="script-line">Before you go...</p>
+      <h2>Feel better<br><em>soon, okay?</em></h2>
+      <p class="final-copy">Rest up, take it easy, and let the people around you spoil you a little. Sending a pocketful of sunshine your way.</p>
+      <button class="final-button" id="finalButton" type="button">One last little surprise ♡</button>
+      <p class="final-message" id="finalMessage" aria-live="polite"></p>
+      <span class="final-signature">made with care, for Sophia</span>
+    </section>
+  </main>
+
+  <footer><span>FOR SOPHIA, WITH A LITTLE EXTRA CARE</span><span>♡</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
